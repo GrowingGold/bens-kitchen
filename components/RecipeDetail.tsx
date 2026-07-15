@@ -140,7 +140,7 @@ export default function RecipeDetail({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          message: `Give me a super fun, playful, and exciting summary of this recipe! Get me PUMPED to make it! Highlight the key ingredients that really matter, give me the quick rundown on how to make it, and make it feel like an adventure. Keep it to 3-4 short paragraphs max. Be enthusiastic and use personality! Here's the recipe:\n\n${recipeContext}`,
+          message: `Give me a concise, helpful summary of this recipe. Include: what makes it special, the key ingredients that matter most, a quick overview of the technique, and any tips for getting it right. Keep it to 2-3 short paragraphs. Be warm and conversational but not over-the-top. No emojis. Here's the recipe:\n\n${recipeContext}`,
         }),
       });
       const data = await res.json();
@@ -239,20 +239,17 @@ export default function RecipeDetail({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          message: `You're a super fun, playful cooking buddy. The user is currently looking at the recipe "${title}" and just pressed the Step-by-Step Cooking Guide button. You ALREADY KNOW what recipe they're making — DO NOT ask them what they want to cook. Just dive right in!
+          message: `Generate a cooking guide script for "${title}" to be read aloud via text-to-speech.
 
-Generate a complete cooking guide script for "${title}" that will be read aloud via text-to-speech.
-
-IMPORTANT RULES:
-- Start with a brief excited intro like "Alright! We're making ${title}! This is gonna be SO good!"
-- Then say: "Quick heads up - if I'm going too fast, just say PAUSE and I'll zip it! Say RESTART when you're ready and we'll keep rolling!"
-- Then list the ingredients they need to gather
-- Then walk through each step clearly and at a relaxed pace
-- Between steps, add a brief transition like "Alright, moving on!" or "You're crushing it!"
-- End with an encouraging finish
-- Keep it conversational, fun, lighthearted, not rushed
+FORMAT RULES:
+- Start with: "Alright, let's make ${title}. Quick heads up, you can say pause anytime and I'll wait. Say continue when you're ready."
+- First section: list the ingredients to gather
+- Then walk through each step clearly at a relaxed pace
+- Between steps, use brief natural transitions
+- End with a short encouraging wrap-up
+- Keep it conversational and clear, not over-the-top
 - Use simple language, no special characters or markdown
-- Separate each section with ||| on its own line so I can split them
+- Separate each section with ||| on its own line
 
 Here's the full recipe:\n\n${recipeContext}`,
         }),

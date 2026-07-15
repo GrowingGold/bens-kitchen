@@ -555,7 +555,7 @@ export default function CookingAssistant() {
                 <div className="text-center py-8">
                   <div className="text-4xl mb-3">{"\u{1F468}\u{200D}\u{1F373}"}</div>
                   <p className="text-sm text-text-muted mb-4">
-                    Hey! I know all 250+ recipes in Ben&apos;s Kitchen. Ask me anything — recipes, cooking tips, substitutions, or just chat about food.
+                    I know all 300+ recipes in Ben&apos;s Kitchen. Ask me anything — find a recipe, get cooking tips, substitutions, or meal ideas.
                   </p>
                   <div className="space-y-2">
                     {["What's an easy crockpot recipe?", "What burger sauces do you have?", "What can I make with bacon and cheese?"].map((q) => (

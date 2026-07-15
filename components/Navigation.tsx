@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
+import NavSearch from "./NavSearch";
 
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false);
@@ -40,12 +41,15 @@ export default function Navigation() {
             <NavLink href="/pantry/">What Can I Make?</NavLink>
             <NavLink href="/community/">Community</NavLink>
             <NavLink href="/categories/cookbook/">Chicken Sandwich Cookbook</NavLink>
+            <NavSearch />
           </div>
 
-          {/* Mobile menu button */}
+          {/* Mobile search + hamburger */}
+          <div className="md:hidden flex items-center gap-3">
+            <NavSearch />
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden relative w-10 h-10 flex items-center justify-center"
+            className="relative w-10 h-10 flex items-center justify-center"
             aria-label="Toggle menu"
             aria-expanded={menuOpen}
           >
@@ -65,6 +69,7 @@ export default function Navigation() {
               }`}
             />
           </button>
+          </div>
         </div>
       </motion.nav>
 
