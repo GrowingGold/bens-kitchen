@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/e44cff75e1fc10a2.css","style"]
+:HL["/_next/static/media/2a65768255d6b625-s.p.d19752fb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/recipes/recipe-73.webp","image",{"type":"image/webp"}]
+0:{"buildId":"VzBymEhEuxlnBuFbrWpVo","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"recipes","paramType":null,"paramKey":"recipes","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"smoked-salmon-honey-chipotle-burrito","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

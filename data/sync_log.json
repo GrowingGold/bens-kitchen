@@ -1,0 +1,2322 @@
+[
+  {
+    "timestamp": "2026-02-21T20:55:25.139242",
+    "status": "success",
+    "steps": {
+      "export": 9,
+      "parse": 16,
+      "enhance": 15,
+      "images": 13,
+      "image_cost": 2.17,
+      "webp_converted": 50
+    },
+    "errors": [],
+    "recipes_added": 16,
+    "total_recipes": 161,
+    "duration_seconds": 977.4
+  },
+  {
+    "timestamp": "2026-02-22T04:00:05.270270",
+    "status": "success",
+    "steps": {
+      "export": 40,
+      "parse": 30,
+      "enhance": 29,
+      "images": 20,
+      "image_cost": 3.34,
+      "webp_converted": 20
+    },
+    "errors": [],
+    "recipes_added": 30,
+    "total_recipes": 186,
+    "duration_seconds": 1543.8
+  },
+  {
+    "timestamp": "2026-02-22T12:47:23.316346",
+    "status": "success",
+    "steps": {
+      "export": 17,
+      "parse": 2,
+      "enhance": 2,
+      "images": 7,
+      "image_cost": 1.17,
+      "webp_converted": 7
+    },
+    "errors": [],
+    "recipes_added": 2,
+    "total_recipes": 188,
+    "duration_seconds": 500.6
+  },
+  {
+    "timestamp": "2026-02-23T04:00:03.601660",
+    "status": "error",
+    "steps": {
+      "export": 33,
+      "parse": 19,
+      "enhance": 19,
+      "images": 18,
+      "image_cost": 3.01,
+      "webp_converted": 18
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1288.9
+  },
+  {
+    "timestamp": "2026-02-23T22:17:00.709216",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 206,
+    "duration_seconds": 79.9
+  },
+  {
+    "timestamp": "2026-02-24T04:00:02.793660",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 1,
+    "total_recipes": 218,
+    "duration_seconds": 71.9
+  },
+  {
+    "timestamp": "2026-02-24T22:58:53.717361",
+    "status": "success",
+    "steps": {
+      "export": 22,
+      "parse": 8,
+      "enhance": 8,
+      "images": 7,
+      "image_cost": 1.17,
+      "webp_converted": 7
+    },
+    "errors": [],
+    "recipes_added": 8,
+    "total_recipes": 225,
+    "duration_seconds": 567.8
+  },
+  {
+    "timestamp": "2026-02-25T00:03:22.333697",
+    "status": "success",
+    "steps": {
+      "export": 18,
+      "parse": 3,
+      "enhance": 3,
+      "images": 3,
+      "image_cost": 0.5,
+      "webp_converted": 4
+    },
+    "errors": [],
+    "recipes_added": 3,
+    "total_recipes": 228,
+    "duration_seconds": 262.5
+  },
+  {
+    "timestamp": "2026-02-25T02:10:53.923495",
+    "status": "success",
+    "steps": {
+      "export": 18,
+      "parse": 3,
+      "enhance": 3,
+      "images": 3,
+      "image_cost": 0.5,
+      "webp_converted": 3
+    },
+    "errors": [],
+    "recipes_added": 3,
+    "total_recipes": 231,
+    "duration_seconds": 282.7
+  },
+  {
+    "timestamp": "2026-02-25T04:00:03.195981",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 231,
+    "duration_seconds": 89.7
+  },
+  {
+    "timestamp": "2026-02-26T04:11:29.846665",
+    "status": "error",
+    "steps": {
+      "export": 16,
+      "parse": 1,
+      "enhance": 0,
+      "images": 1,
+      "image_cost": 0.17,
+      "webp_converted": 1
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 8927.8
+  },
+  {
+    "timestamp": "2026-02-27T04:12:40.839876",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 232,
+    "duration_seconds": 4245.0
+  },
+  {
+    "timestamp": "2026-02-28T04:00:02.754100",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 27.7
+  },
+  {
+    "timestamp": "2026-03-01T04:00:05.165432",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 1,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 232,
+    "duration_seconds": 99.1
+  },
+  {
+    "timestamp": "2026-03-02T04:00:05.656965",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 232,
+    "duration_seconds": 93.8
+  },
+  {
+    "timestamp": "2026-03-03T04:15:58.414326",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 232,
+    "duration_seconds": 3123.2
+  },
+  {
+    "timestamp": "2026-03-04T04:03:16.374387",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 232,
+    "duration_seconds": 3613.5
+  },
+  {
+    "timestamp": "2026-03-05T04:05:31.220547",
+    "status": "success",
+    "steps": {
+      "export": 16,
+      "parse": 1,
+      "enhance": 0,
+      "images": 1,
+      "image_cost": 0.17,
+      "webp_converted": 1
+    },
+    "errors": [],
+    "recipes_added": 1,
+    "total_recipes": 233,
+    "duration_seconds": 22901.6
+  },
+  {
+    "timestamp": "2026-03-06T04:03:12.501228",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 233,
+    "duration_seconds": 6754.9
+  },
+  {
+    "timestamp": "2026-03-07T04:00:05.340523",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 233,
+    "duration_seconds": 110.7
+  },
+  {
+    "timestamp": "2026-03-08T05:03:35.677845",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1371.7
+  },
+  {
+    "timestamp": "2026-03-09T03:03:36.600478",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 233,
+    "duration_seconds": 92.6
+  },
+  {
+    "timestamp": "2026-03-10T03:01:31.958451",
+    "status": "success",
+    "steps": {
+      "export": 16,
+      "parse": 1,
+      "enhance": 0,
+      "images": 1,
+      "image_cost": 0.17,
+      "webp_converted": 1
+    },
+    "errors": [],
+    "recipes_added": 1,
+    "total_recipes": 234,
+    "duration_seconds": 22129.4
+  },
+  {
+    "timestamp": "2026-03-11T03:07:34.261902",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 2103.9
+  },
+  {
+    "timestamp": "2026-03-12T03:04:49.194024",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 129.6
+  },
+  {
+    "timestamp": "2026-03-13T10:45:20.583251",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 104.4
+  },
+  {
+    "timestamp": "2026-03-14T03:01:52.421742",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1016.7
+  },
+  {
+    "timestamp": "2026-03-15T03:07:16.219077",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 2678.8
+  },
+  {
+    "timestamp": "2026-03-16T04:14:49.434981",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1724.1
+  },
+  {
+    "timestamp": "2026-03-17T04:09:13.767452",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 7328.1
+  },
+  {
+    "timestamp": "2026-03-18T02:03:40.195880",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 13398.9
+  },
+  {
+    "timestamp": "2026-03-19T02:01:16.365078",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1918.1
+  },
+  {
+    "timestamp": "2026-03-20T02:05:00.230522",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1169.4
+  },
+  {
+    "timestamp": "2026-03-21T02:05:02.578510",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 8212.7
+  },
+  {
+    "timestamp": "2026-03-22T02:00:24.324525",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 10978.8
+  },
+  {
+    "timestamp": "2026-03-23T02:09:45.484766",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 8947.9
+  },
+  {
+    "timestamp": "2026-03-24T02:13:44.014032",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 4310.7
+  },
+  {
+    "timestamp": "2026-03-25T02:10:17.197831",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 7753.0
+  },
+  {
+    "timestamp": "2026-03-26T02:17:34.277401",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 6273.1
+  },
+  {
+    "timestamp": "2026-03-27T02:11:06.832215",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 8758.5
+  },
+  {
+    "timestamp": "2026-03-28T02:12:59.829251",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 2701.3
+  },
+  {
+    "timestamp": "2026-03-29T02:08:08.120196",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 3599.4
+  },
+  {
+    "timestamp": "2026-03-30T02:14:22.428044",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 9925.3
+  },
+  {
+    "timestamp": "2026-03-31T02:03:43.715625",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 8071.6
+  },
+  {
+    "timestamp": "2026-04-01T03:00:18.719091",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 1995.9
+  },
+  {
+    "timestamp": "2026-04-02T03:06:26.811695",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 1976.6
+  },
+  {
+    "timestamp": "2026-04-03T03:14:13.873276",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 17.4
+  },
+  {
+    "timestamp": "2026-04-04T03:12:05.552389",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 330.6
+  },
+  {
+    "timestamp": "2026-04-05T03:00:01.401314",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 73.7
+  },
+  {
+    "timestamp": "2026-04-06T03:04:23.740082",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 950.3
+  },
+  {
+    "timestamp": "2026-04-07T03:04:58.096026",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 3195.6
+  },
+  {
+    "timestamp": "2026-04-08T03:11:00.495327",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 100.9
+  },
+  {
+    "timestamp": "2026-04-09T03:03:27.077293",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 79.6
+  },
+  {
+    "timestamp": "2026-04-10T03:15:27.286323",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 5208.2
+  },
+  {
+    "timestamp": "2026-04-11T03:00:28.540405",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 104.1
+  },
+  {
+    "timestamp": "2026-04-12T03:07:41.382153",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 234,
+    "duration_seconds": 3203.2
+  },
+  {
+    "timestamp": "2026-04-13T13:13:52.468900",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 58.7
+  },
+  {
+    "timestamp": "2026-04-14T03:00:03.650311",
+    "status": "error",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 877.8
+  },
+  {
+    "timestamp": "2026-04-15T03:00:02.653239",
+    "status": "success",
+    "steps": {
+      "export": 16,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 1,
+    "total_recipes": 235,
+    "duration_seconds": 97.2
+  },
+  {
+    "timestamp": "2026-04-16T03:09:05.209490",
+    "status": "success",
+    "steps": {
+      "export": 15,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 235,
+    "duration_seconds": 1218.8
+  },
+  {
+    "timestamp": "2026-04-17T03:03:23.973957",
+    "status": "success",
+    "steps": {
+      "export": 26,
+      "parse": 11,
+      "enhance": 0,
+      "images": 11,
+      "image_cost": 1.84,
+      "webp_converted": 11
+    },
+    "errors": [],
+    "recipes_added": 11,
+    "total_recipes": 246,
+    "duration_seconds": 22300.6
+  },
+  {
+    "timestamp": "2026-04-18T03:11:08.450254",
+    "status": "success",
+    "steps": {
+      "export": 29,
+      "parse": 14,
+      "enhance": 0,
+      "images": 10,
+      "image_cost": 1.67,
+      "webp_converted": 10
+    },
+    "errors": [],
+    "recipes_added": 14,
+    "total_recipes": 260,
+    "duration_seconds": 25174.7
+  },
+  {
+    "timestamp": "2026-04-19T03:00:04.958564",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 169.6
+  },
+  {
+    "timestamp": "2026-04-20T03:13:58.854738",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 8084.9
+  },
+  {
+    "timestamp": "2026-04-22T02:07:43.453816",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 23,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 11434.8
+  },
+  {
+    "timestamp": "2026-04-23T02:01:04.358980",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 3,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 2408.2
+  },
+  {
+    "timestamp": "2026-04-24T02:07:54.278108",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 17448.4
+  },
+  {
+    "timestamp": "2026-04-25T02:01:37.442562",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 1,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 16162.7
+  },
+  {
+    "timestamp": "2026-04-26T02:02:18.543221",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 10963.5
+  },
+  {
+    "timestamp": "2026-04-27T02:10:14.791320",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 11261.2
+  },
+  {
+    "timestamp": "2026-04-28T02:13:53.934071",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 12252.7
+  },
+  {
+    "timestamp": "2026-04-29T02:13:46.237746",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 16712.4
+  },
+  {
+    "timestamp": "2026-04-30T02:12:59.609210",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 12797.0
+  },
+  {
+    "timestamp": "2026-05-01T02:04:37.120177",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 260,
+    "duration_seconds": 1234.4
+  },
+  {
+    "timestamp": "2026-05-02T02:07:50.058106",
+    "status": "success",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 1,
+    "total_recipes": 261,
+    "duration_seconds": 40593.7
+  },
+  {
+    "timestamp": "2026-05-03T02:11:47.294617",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 19929.6
+  },
+  {
+    "timestamp": "2026-05-04T02:07:48.065125",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 261,
+    "duration_seconds": 5838.0
+  },
+  {
+    "timestamp": "2026-05-05T02:11:44.464993",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 261,
+    "duration_seconds": 4829.1
+  },
+  {
+    "timestamp": "2026-05-06T02:14:23.245188",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 261,
+    "duration_seconds": 22402.8
+  },
+  {
+    "timestamp": "2026-05-07T02:12:29.345572",
+    "status": "success",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [],
+    "recipes_added": 0,
+    "total_recipes": 261,
+    "duration_seconds": 8726.9
+  },
+  {
+    "timestamp": "2026-05-08T02:04:29.594437",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 2849.7
+  },
+  {
+    "timestamp": "2026-05-09T02:00:04.915956",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 195.9
+  },
+  {
+    "timestamp": "2026-05-10T02:01:34.833296",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 2134.7
+  },
+  {
+    "timestamp": "2026-05-11T02:00:03.312556",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 181.5
+  },
+  {
+    "timestamp": "2026-05-12T02:00:04.801375",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 185.2
+  },
+  {
+    "timestamp": "2026-05-13T02:14:28.643073",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 9974.4
+  },
+  {
+    "timestamp": "2026-05-14T02:00:05.310524",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 184.1
+  },
+  {
+    "timestamp": "2026-05-15T02:14:50.467706",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 32801.2
+  },
+  {
+    "timestamp": "2026-05-16T02:12:39.071485",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 43011.5
+  },
+  {
+    "timestamp": "2026-05-17T02:00:00.750814",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 23810.5
+  },
+  {
+    "timestamp": "2026-05-18T02:08:29.855625",
+    "status": "error",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 28586.5
+  },
+  {
+    "timestamp": "2026-05-19T02:00:03.747266",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 196.0
+  },
+  {
+    "timestamp": "2026-05-20T02:00:06.581673",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 190.8
+  },
+  {
+    "timestamp": "2026-05-21T02:05:47.307659",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 14928.2
+  },
+  {
+    "timestamp": "2026-05-22T02:09:31.247840",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 10050.1
+  },
+  {
+    "timestamp": "2026-05-23T02:12:01.474904",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 44325.8
+  },
+  {
+    "timestamp": "2026-05-24T02:11:54.956128",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 24134.9
+  },
+  {
+    "timestamp": "2026-05-25T02:15:00.753573",
+    "status": "error",
+    "steps": {
+      "export": 2,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 6240.6
+  },
+  {
+    "timestamp": "2026-05-26T02:00:02.479046",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 226.2
+  },
+  {
+    "timestamp": "2026-05-27T02:00:04.892852",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 230.5
+  },
+  {
+    "timestamp": "2026-05-28T02:38:11.550672",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 21091.4
+  },
+  {
+    "timestamp": "2026-05-29T02:11:03.502143",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 25627.2
+  },
+  {
+    "timestamp": "2026-05-30T02:00:05.555427",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 199.0
+  },
+  {
+    "timestamp": "2026-05-31T01:16:51.094345",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 16285.6
+  },
+  {
+    "timestamp": "2026-06-01T01:00:03.520391",
+    "status": "error",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 218.6
+  },
+  {
+    "timestamp": "2026-06-02T01:05:55.779084",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 36647.7
+  },
+  {
+    "timestamp": "2026-06-03T01:00:15.941659",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 3457.1
+  },
+  {
+    "timestamp": "2026-06-04T01:04:58.770986",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 31213.0
+  },
+  {
+    "timestamp": "2026-06-05T01:09:46.928037",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 18846.5
+  },
+  {
+    "timestamp": "2026-06-06T01:14:52.084196",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 25315.1
+  },
+  {
+    "timestamp": "2026-06-07T01:03:43.489744",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 27813.6
+  },
+  {
+    "timestamp": "2026-06-08T01:00:36.542072",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 26658.0
+  },
+  {
+    "timestamp": "2026-06-09T02:02:40.011572",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 40434.8
+  },
+  {
+    "timestamp": "2026-06-10T15:32:40.071551",
+    "status": "error",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 292.1
+  },
+  {
+    "timestamp": "2026-06-11T02:00:03.735044",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 335.1
+  },
+  {
+    "timestamp": "2026-06-12T02:00:03.993983",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 238.3
+  },
+  {
+    "timestamp": "2026-06-13T02:07:02.824196",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 52532.3
+  },
+  {
+    "timestamp": "2026-06-14T02:01:26.897804",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "Next.js build failed"
+    ],
+    "duration_seconds": 73841.2
+  },
+  {
+    "timestamp": "2026-06-15T02:00:03.425578",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 27541.9
+  },
+  {
+    "timestamp": "2026-06-16T02:00:04.394557",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 196.7
+  },
+  {
+    "timestamp": "2026-06-17T02:05:02.591696",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 35425.9
+  },
+  {
+    "timestamp": "2026-06-18T02:07:31.534039",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 31838.1
+  },
+  {
+    "timestamp": "2026-06-22T13:02:15.905049",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 250.9
+  },
+  {
+    "timestamp": "2026-06-23T02:02:04.014072",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 29282.3
+  },
+  {
+    "timestamp": "2026-06-24T02:14:30.261300",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 41992.2
+  },
+  {
+    "timestamp": "2026-06-25T02:04:00.284493",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 78148.8
+  },
+  {
+    "timestamp": "2026-06-26T02:09:09.966673",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 36942.6
+  },
+  {
+    "timestamp": "2026-06-27T02:00:05.263668",
+    "status": "error",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 215.9
+  },
+  {
+    "timestamp": "2026-06-28T02:00:24.827370",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 53949.3
+  },
+  {
+    "timestamp": "2026-06-29T02:03:01.884363",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 36821.1
+  },
+  {
+    "timestamp": "2026-06-30T02:06:12.168853",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 24929.5
+  },
+  {
+    "timestamp": "2026-07-01T02:00:03.596810",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 261.5
+  },
+  {
+    "timestamp": "2026-07-02T02:12:41.386527",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 21221.1
+  },
+  {
+    "timestamp": "2026-07-03T02:14:50.616440",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 15603.1
+  },
+  {
+    "timestamp": "2026-07-04T02:06:50.689009",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 53978.0
+  },
+  {
+    "timestamp": "2026-07-05T02:06:23.932344",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 122428.5
+  },
+  {
+    "timestamp": "2026-07-07T02:11:17.145882",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 37623.0
+  },
+  {
+    "timestamp": "2026-07-08T02:00:04.690130",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 1180.9
+  },
+  {
+    "timestamp": "2026-07-09T02:00:03.908493",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 258.8
+  },
+  {
+    "timestamp": "2026-07-10T02:11:20.869039",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 23942.8
+  },
+  {
+    "timestamp": "2026-07-11T02:00:03.129230",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 258.2
+  },
+  {
+    "timestamp": "2026-07-12T02:00:03.358587",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 260.8
+  },
+  {
+    "timestamp": "2026-07-13T02:14:50.254217",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 21119.3
+  },
+  {
+    "timestamp": "2026-07-14T02:15:08.082800",
+    "status": "error",
+    "steps": {
+      "export": 9,
+      "parse": 1,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 17409.5
+  },
+  {
+    "timestamp": "2026-07-15T12:59:18.111950",
+    "status": "error",
+    "steps": {
+      "export": 8,
+      "parse": 0,
+      "enhance": 0,
+      "images": 0,
+      "image_cost": 0.0,
+      "webp_converted": 0
+    },
+    "errors": [
+      "gh-pages deploy failed"
+    ],
+    "duration_seconds": 329.3
+  }
+]
