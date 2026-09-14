@@ -1,4 +1,5 @@
 import { loadAllRecipes } from "@/lib/recipes";
+import { loadReviewStats, statFor } from "@/lib/reviewStats";
 import RecipeDetail from "@/components/RecipeDetail";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -45,17 +46,20 @@ function parseCookTime(cookTime: string): string {
   return `PT${match[1]}M`;
 }
 
-function buildRecipeJsonLd(recipe: {
-  title: string;
-  slug: string;
-  description: string;
-  ingredients: { item: string; amount?: string }[];
-  directions: string[];
-  image: string | null;
-  cookTime: string;
-  servings: number;
-  categoryName: string;
-}) {
+function buildRecipeJsonLd(
+  recipe: {
+    title: string;
+    slug: string;
+    description: string;
+    ingredients: { item: string; amount?: string }[];
+    directions: string[];
+    image: string | null;
+    cookTime: string;
+    servings: number;
+    categoryName: string;
+  },
+  rating?: { count: number; average: number }
+) {
   return {
     "@context": "https://schema.org",
     "@type": "Recipe",
@@ -78,6 +82,17 @@ function buildRecipeJsonLd(recipe: {
       position: i + 1,
       text: step,
     })),
+    keywords: [recipe.categoryName, recipe.title].join(", "),
+    // Only emitted when real reviews exist — a zero-count rating is invalid markup.
+    aggregateRating: rating
+      ? {
+          "@type": "AggregateRating",
+          ratingValue: rating.average,
+          reviewCount: rating.count,
+          bestRating: 5,
+          worstRating: 1,
+        }
+      : undefined,
   };
 }
 
@@ -103,7 +118,11 @@ export default async function RecipePage({
       categoryName: r.categoryName,
     }));
 
-  const jsonLd = buildRecipeJsonLd(recipe);
+  const reviewStats = await loadReviewStats();
+  const jsonLd = buildRecipeJsonLd(
+    recipe,
+    statFor(reviewStats, recipe.slug, recipe.source)
+  );
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",

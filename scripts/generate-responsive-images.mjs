@@ -8,6 +8,7 @@ const DIRS = [
   "images/personal/recipes",
   "images/chapters",
   "images/personal/categories",
+  "images/cover",
 ];
 const WIDTHS = [400, 800];
 const BLUR_SIZE = 20;

@@ -1,14 +1,24 @@
 import type { NextConfig } from "next";
-import path from "path";
 
 const nextConfig: NextConfig = {
-  output: "export",
-  images: {
-    unoptimized: true,
-  },
   trailingSlash: true,
   turbopack: {
-    root: path.resolve(__dirname, ".."),
+    root: __dirname,
+  },
+  async redirects() {
+    return [
+      // Old site URLs — kept from the pre-Vercel _redirects file
+      {
+        source: "/bens-big-beautiful-cookbook/:path*",
+        destination: "/categories/cookbook/",
+        permanent: true,
+      },
+      {
+        source: "/chicken-sandwiches/:path*",
+        destination: "/categories/cookbook/",
+        permanent: true,
+      },
+    ];
   },
 };
 

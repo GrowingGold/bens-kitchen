@@ -209,7 +209,7 @@ export function loadAllRecipes(): Recipe[] {
 
     const imgPath = `${basePath}/images/personal/recipes/${r.slug}.webp`;
     const imgExists = fs.existsSync(
-      path.join(process.cwd(), "..", `images/personal/recipes/${r.slug}.webp`)
+      path.join(process.cwd(), "public", `images/personal/recipes/${r.slug}.webp`)
     );
 
     const SUBCAT_NAMES: Record<string, string> = {
@@ -273,12 +273,17 @@ export function loadCategories(): Category[] {
     } else {
       const catImgPath = path.join(
         process.cwd(),
-        "..",
+        "public",
         `images/personal/categories/${id}.webp`
       );
       if (fs.existsSync(catImgPath)) {
         image = `${basePath}/images/personal/categories/${id}.webp`;
       }
+    }
+
+    // The cookbook category has no category art of its own — use the cover.
+    if (!image) {
+      image = `${basePath}/images/cover/cover.webp`;
     }
 
     categories.push({

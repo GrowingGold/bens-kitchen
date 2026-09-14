@@ -3,18 +3,12 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const TTS_URL =
-  process.env.NEXT_PUBLIC_N8N_TTS_URL || "https://n8n-main-instance-production-c69d.up.railway.app/webhook/tts";
-const CHAT_URL =
-  process.env.NEXT_PUBLIC_N8N_CHAT_URL || "https://n8n-main-instance-production-c69d.up.railway.app/webhook/chat";
+// Served by our own Next.js route — no external workflow host in the loop.
+const CHAT_URL = "/api/chat/";
 
 interface Message {
   role: "user" | "assistant";
   content: string;
-}
-
-interface RecipeKnowledge {
-  t: string; s: string; c: string; src: string; d: string; i: string[]; dir: string[]; sc?: string;
 }
 
 type LiveState = "idle" | "listening" | "thinking" | "speaking";
@@ -30,34 +24,21 @@ export default function CookingAssistant() {
   const [speaking, setSpeaking] = useState(false);
   const [speechSupported, setSpeechSupported] = useState(false);
   const [ttsEnabled, setTtsEnabled] = useState(true);
-  const [catalog, setCatalog] = useState("");
-  const [recipes, setRecipes] = useState<RecipeKnowledge[]>([]);
   const [showLabel, setShowLabel] = useState(true);
   const [liveTranscript, setLiveTranscript] = useState("");
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<SpeechRecognition | null>(null);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
   const liveModeRef = useRef(false);
   const messagesRef = useRef<Message[]>([]);
-  const catalogRef = useRef("");
-  const recipesRef = useRef<RecipeKnowledge[]>([]);
   const abortRef = useRef<AbortController | null>(null);
   const isSpeakingRef = useRef(false);
 
   // Keep refs in sync
   useEffect(() => { liveModeRef.current = liveMode; }, [liveMode]);
   useEffect(() => { messagesRef.current = messages; }, [messages]);
-  useEffect(() => { catalogRef.current = catalog; }, [catalog]);
-  useEffect(() => { recipesRef.current = recipes; }, [recipes]);
-
-  // Load data
-  useEffect(() => {
-    const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
-    fetch(`${base}/recipe-catalog.txt`).then((r) => r.text()).then(setCatalog).catch(() => {});
-    fetch(`${base}/recipe-knowledge.json`).then((r) => r.json()).then(setRecipes).catch(() => {});
-  }, []);
 
   useEffect(() => {
     const SR = typeof window !== "undefined" ? window.SpeechRecognition || window.webkitSpeechRecognition : null;
@@ -67,28 +48,10 @@ export default function CookingAssistant() {
   useEffect(() => { messagesEndRef.current?.scrollIntoView({ behavior: "smooth" }); }, [messages, loading]);
   useEffect(() => { if (open && !liveMode) setTimeout(() => inputRef.current?.focus(), 300); }, [open, liveMode]);
 
-  const findRelevantRecipes = useCallback((text: string): string => {
-    const r = recipesRef.current;
-    if (!r.length) return "";
-    const words = text.toLowerCase().split(/\s+/);
-    const scored = r.map((rec) => {
-      let score = 0;
-      const tl = rec.t.toLowerCase();
-      for (const w of words) { if (w.length < 3) continue; if (tl.includes(w)) score += 3; if (rec.c.toLowerCase().includes(w)) score += 1; if (rec.d.toLowerCase().includes(w)) score += 1; }
-      return { recipe: rec, score };
-    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
-    if (!scored.length) return "";
-    return scored.map(({ recipe: rec }) => {
-      const catLabel = rec.sc ? `${rec.c} > ${rec.sc}` : rec.c;
-      const lines = [`**${rec.t}** [${catLabel}] (${rec.src})`, `Description: ${rec.d}`, `Ingredients: ${rec.i.join("; ")}`];
-      if (rec.dir.length) lines.push(`Directions: ${rec.dir.map((d, i) => `${i + 1}. ${d}`).join(" ")}`);
-      return lines.join("\n");
-    }).join("\n\n");
-  }, []);
-
   // Stop any audio immediately
   const stopAudio = useCallback(() => {
-    if (audioRef.current) { audioRef.current.pause(); audioRef.current.currentTime = 0; audioRef.current = null; }
+    if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+    utteranceRef.current = null;
     setSpeaking(false);
     isSpeakingRef.current = false;
   }, []);
@@ -122,22 +85,57 @@ export default function CookingAssistant() {
     abortRef.current = controller;
 
     try {
-      const recipeContext = findRelevantRecipes(text);
       const res = await fetch(CHAT_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           messages: msgs.slice(-10).map((m) => ({ role: m.role, content: m.content })),
-          catalog: catalogRef.current,
-          recipeContext: recipeContext || undefined,
         }),
         signal: controller.signal,
       });
 
-      if (!res.ok) throw new Error("API error");
-      const data = await res.json();
-      const reply = data.reply || "Hmm, I'm drawing a blank. Try asking again!";
-      setMessages((prev) => [...prev, { role: "assistant", content: reply }]);
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        const msg =
+          err.code === "insufficient_quota"
+            ? "My AI credits just ran out — Ben needs to top them up. Back soon!"
+            : res.status === 429
+              ? "Whoa, one at a time! Give me a few seconds and ask again."
+              : null;
+        if (msg) {
+          setMessages((prev) => [...prev, { role: "assistant", content: msg }]);
+          onError();
+          return;
+        }
+        throw new Error("API error");
+      }
+      // Stream the reply in so text appears as it's generated.
+      const reader = res.body?.getReader();
+      const decoder = new TextDecoder();
+      let reply = "";
+
+      setMessages((prev) => [...prev, { role: "assistant", content: "" }]);
+
+      while (reader) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        reply += decoder.decode(value, { stream: true });
+        setMessages((prev) => {
+          const next = [...prev];
+          next[next.length - 1] = { role: "assistant", content: reply };
+          return next;
+        });
+      }
+
+      if (!reply) {
+        reply = "Hmm, I'm drawing a blank. Try asking again!";
+        setMessages((prev) => {
+          const next = [...prev];
+          next[next.length - 1] = { role: "assistant", content: reply };
+          return next;
+        });
+      }
+
       abortRef.current = null;
       onReply(reply);
     } catch (e: unknown) {
@@ -147,53 +145,46 @@ export default function CookingAssistant() {
     } finally {
       setLoading(false);
     }
-  }, [findRelevantRecipes]);
+  }, []);
 
-  // Direct OpenAI TTS call (no n8n middleman)
+  // Browser speech synthesis — same Web Speech API family as the recognition
+  // above, so voice output costs nothing per use.
   const playTTS = useCallback(async (text: string): Promise<void> => {
+    const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+    if (!synth) return;
+
     setSpeaking(true);
     isSpeakingRef.current = true;
 
-    const controller = new AbortController();
-    abortRef.current = controller;
-
     try {
-      const res = await fetch(TTS_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text }),
-        signal: controller.signal,
-      });
+      synth.cancel();
 
-      if (!res.ok) throw new Error("TTS error");
-      const blob = await res.blob();
-      const url = URL.createObjectURL(blob);
-
-      return new Promise<void>((resolve) => {
-        const audio = new Audio(url);
-        audioRef.current = audio;
-        audio.onended = () => {
+      return await new Promise<void>((resolve) => {
+        const done = () => {
           setSpeaking(false);
           isSpeakingRef.current = false;
-          URL.revokeObjectURL(url);
-          audioRef.current = null;
+          utteranceRef.current = null;
           abortRef.current = null;
           resolve();
         };
-        audio.onerror = () => {
-          setSpeaking(false);
-          isSpeakingRef.current = false;
-          URL.revokeObjectURL(url);
-          audioRef.current = null;
-          abortRef.current = null;
-          resolve();
-        };
-        audio.play().catch(() => { setSpeaking(false); isSpeakingRef.current = false; resolve(); });
+
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = "en-US";
+        utterance.rate = 1.05;
+        const preferred = synth
+          .getVoices()
+          .find((v) => v.lang.startsWith("en") && /Samantha|Google US English|Natural/i.test(v.name));
+        if (preferred) utterance.voice = preferred;
+
+        utterance.onend = done;
+        utterance.onerror = done;
+
+        utteranceRef.current = utterance;
+        synth.speak(utterance);
       });
-    } catch (e: unknown) {
+    } catch {
       setSpeaking(false);
       isSpeakingRef.current = false;
-      if (e instanceof Error && e.name === "AbortError") return;
     }
   }, []);
 

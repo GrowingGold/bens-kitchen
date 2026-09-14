@@ -5,8 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { supabase } from "@/lib/supabase";
 import { getUser, setUser } from "@/lib/user";
 
-const PARSE_URL =
-  process.env.NEXT_PUBLIC_N8N_PARSE_URL || "https://n8n-main-instance-production-c69d.up.railway.app/webhook/parse-recipe";
+// Served by our own Next.js route — no external workflow host in the loop.
+const PARSE_URL = "/api/parse-recipe/";
 
 function slugify(text: string): string {
   return text
@@ -48,7 +48,6 @@ export default function CommunitySubmitForm({
     setErrorMsg("");
 
     try {
-      // Call n8n webhook to parse recipe
       const res = await fetch(PARSE_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
